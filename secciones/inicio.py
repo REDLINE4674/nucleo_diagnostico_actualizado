@@ -1,3 +1,12 @@
+#Equipo 1
+#Cruz Andrade Oscar Eduardo
+#Contreras Pacheco Ever Adael
+#Diaz Gonzalez Donovan Yanci
+#Flores Hernandez Jose Manuel
+
+#Seccion D02
+#Calendario 2026B
+
 from pathlib import Path
 import tkinter as tk
 from PIL import Image, ImageTk

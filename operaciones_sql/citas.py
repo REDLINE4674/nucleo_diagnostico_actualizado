@@ -1,3 +1,11 @@
+#Equipo 1
+#Cruz Andrade Oscar Eduardo
+#Contreras Pacheco Ever Adael
+#Diaz Gonzalez Donovan Yanci
+#Flores Hernandez Jose Manuel
+
+#Seccion D02
+#Calendario 2026B
 """Consultas y operaciones SQL para citas."""
 
 from datetime import date, datetime
